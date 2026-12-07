@@ -2,14 +2,14 @@
 
 A curated list of books for startup founders
 
-> **806 items in 20 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [startup-books.ever.works](https://startup-books.ever.works).
+> **807 items in 20 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [startup-books.ever.works](https://startup-books.ever.works).
 
 ## 📑 Categories
 
 - [Leadership & Management](categories/leadership-management.md) (89)
 - [Marketing & Sales](categories/marketing-sales.md) (64)
 - [Biographies](categories/biographies.md) (160)
-- [Personal Development](categories/personal-development.md) (79)
+- [Personal Development](categories/personal-development.md) (80)
 - [Business Strategy](categories/business-strategy.md) (60)
 - [Customer Development](categories/customer-development.md) (24)
 - [Growth & Scaling](categories/growth-scaling.md) (48)
